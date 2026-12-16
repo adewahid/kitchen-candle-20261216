@@ -1,8 +1,8 @@
 # Kitchen Candle: An Inspired-by Mahogany Teakwood Recipe
 
-![make.fun competition](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a.svg)
-![rank](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/adewahid/kitchen-candle-20261216/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/adewahid/kitchen-candle-20261216/reward.svg)
+[![make.fun](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a.svg)](https://make.fun/c/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a?ref=zsgcm8j7)
+[![rank](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/adewahid/kitchen-candle-20261216/rank.svg)](https://make.fun/c/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a?ref=zsgcm8j7)
+[![reward](https://make.fun/badge/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a/adewahid/kitchen-candle-20261216/reward.svg)](https://make.fun/c/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a?ref=zsgcm8j7)
 
 An original DIY scented-candle recipe inspired by Mahogany Teakwood, built
 only from its public notes: rich mahogany, black teakwood, dark oak, and
@@ -20,6 +20,8 @@ and oak, so the room reads warm and settled rather than perfumed. The
 revision also clarifies the mixing step: two slow minutes of stirring at
 65°C binds the fragrance into the wax while protecting that delicate
 lavender top note from the heat.
+
+Light it for twenty minutes after cooking and the lingering garlic and oil fade behind warm wood, leaving the kitchen ready for tea rather than another meal.
 
 Competition: https://make.fun/c/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a
 
